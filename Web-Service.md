@@ -17,4 +17,4 @@ The [Flask](http://flask.pocoo.org/) micro-framework is a lightweight framework 
 3. Azure  
 Azure offers both Windows and Linux based operating systems. However, this is not an issue as Python can be compiled for any operating system with a Python compiler installed.
 4. Test extraction  
-This is possibly the most important reason for choosing Python. It offers binding to OCR (Optical Character Recognition) libraries such as [pytesseract](https://pypi.python.org/pypi/pytesseract) for the [tesseract](https://github.com/tesseract-ocr/tesseract) library. However, Python, unlike C++ which the tesseract is written in, alows for quick prototyping.
+This is possibly the most important reason for choosing Python. It offers binding to OCR (Optical Character Recognition) libraries such as [pytesseract](https://pypi.python.org/pypi/pytesseract) for the [tesseract](https://github.com/tesseract-ocr/tesseract) library. However, Python, unlike C++ which the tesseract library is written in, allows for quick prototyping.
