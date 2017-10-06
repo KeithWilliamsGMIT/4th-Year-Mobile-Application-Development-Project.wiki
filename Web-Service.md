@@ -19,3 +19,5 @@ A database will be required to persist user data. This data will not be complex 
 
 ### Tesseract
 One of the key pieces of functionality that this web service must have, and one of the most difficult to implement, is parsing text from an image. Python offers binding to many computer vision and OCR (Optical Character Recognition) libraries. For example, [pytesseract](https://pypi.python.org/pypi/pytesseract) for the [tesseract](https://github.com/tesseract-ocr/tesseract) OCR library. Is library is a good starting point for extracting text from the image. However, Python, unlike C++ which the tesseract library is written in, allows for quick prototyping as mentioned earlier. This will help to drastically reduce development time.
+
+**Instructions for setting up and running this web service can be found in the README file for this project.**
