@@ -48,9 +48,9 @@ Finally, we must use the values we noted above to allow these identity providers
 2. Click Settings, and then Authentication/Authorization.
 3. If the Authentication/Authorization feature is not enabled, turn the switch to On.
 4. Click Google and paste in the App ID and App Secret values.
-6. Click OK.
-7. Click Save.
-8. Repeat steps 4, 5 and 6 for Microsoft, pasting in the Application ID and password values.
+5. Click OK.
+6. Click Save.
+7. Repeat steps 4, 5 and 6 for Microsoft, pasting in the Application ID and password values.
 
 Now the mobile app service is configured to use Google an an identity provider for authentication. The next step is to configure the Xamarin Forms application to login using Google.
 
