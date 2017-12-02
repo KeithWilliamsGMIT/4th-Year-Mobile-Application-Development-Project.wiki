@@ -22,7 +22,7 @@ This section outlines the steps taken in order to configure an identity provider
 8. Select your Email address, enter a Product Name, and click Save.
 9. In the Credentials tab, click Create credentials > OAuth client ID, then select Web application.
 10. Paste the app service URL copied earlier into Authorized JavaScript Origins
-11. Paste your redirect URI into Authorized Redirect URI. (https://<app-service-url>/.auth/login/google/callback)
+11. Paste your redirect URI into Authorized Redirect URI. (https://&lt;app-service-url&gt;/.auth/login/google/callback)
 12. Click Create and note the values of the client ID and client secret.
 
 ## Register your app with Microsoft Account
@@ -34,7 +34,7 @@ This section outlines the steps taken in order to configure an identity provider
 6. Click Create application.
 7. Note the Application ID for later use.
 8. Under "Platforms", click Add Platform and select "Web".
-9. Under "Redirect URIs", supply the endpoint for your application (https://<app-service-url>/.auth/login/microsoftaccount/callback).
+9. Under "Redirect URIs", supply the endpoint for your application (https://&lt;app-service-url&gt;/.auth/login/microsoftaccount/callback).
 10. Click Save.
 11. Under "Application Secrets", click Generate New Password.
 12. Note the password for later use.
