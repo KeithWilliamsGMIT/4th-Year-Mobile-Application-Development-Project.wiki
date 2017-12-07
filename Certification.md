@@ -30,6 +30,22 @@ Set the application number and name in the Android manifest section of project P
 ### UWP
 1. Test the application using the [Windows App Certification Kit](https://developer.microsoft.com/en-us/windows/develop/app-certification-kit)
 
+# Certification
+Once the apps are prepared we can submit them for certification.
+
+### UWP
+1. Login to the [Windows Dev Center](https://developer.microsoft.com/).
+2. Navigate to the dashboard and create a new application.
+3. Reserve the name of the application.
+4. Click on the "Start your submission" option.
+5. From here you will need to fill out a number of categories in order to submit the application for certification. These include the following:  
+  * Pricing and availability
+  * Properties
+  * Age ratings
+  * Packages
+  * Store listings
+  * Notes for certification
+
 # Conclusion
 I found that there is considerable more effort required to certify and publish a cross-platform app. Each platform introduced different problems and had different requirements that needed to be met.
 
